@@ -1,6 +1,6 @@
 # Markdown文档生成Skill
 
-本项目提供通用的Markdown文档生成与修改skill，面向支持skill机制的agent客户端和不同用户环境。它不依赖某个特定客户端的安装目录，也不假定用户电脑上存在指定插件。只有用户明确要求使用本skill时才会触发。用户只是提到Markdown或文档时，不会自动套用本skill。
+本项目提供通用的Markdown文档生成与修改skill，面向支持skill机制的agent客户端和不同用户环境。只有用户明确要求使用本skill时才会触发。用户只是提到Markdown或文档时，不会自动套用本skill。
 
 ## 设计背景
 
@@ -30,8 +30,4 @@ npx skills add litfa/create-markdown-docs-skill
 
 ## 使用方式
 
-在支持skill的agent客户端中，明确要求使用本skill生成或修改文档，并提供主题或源材料。具体调用方式由客户端决定，本项目不规定客户端专属命令。生成前，每次都会询问用户是否需要使用`lieflat-less-ai-tone`减少AI味。若用户需要且当前客户端已安装并能调用该skill，就按其流程处理。若当前环境不可用，则提供项目地址https://github.com/larashero3-dotcom/lieflat-less-ai-tone并询问用户是否安装。不会假定用户电脑上的插件、安装位置或特定路径，也不会未经确认自行安装。
-
-## 项目文件
-
-`SKILL.md`定义触发条件、生成流程、文档规范和交付前检查要求。使用者可以根据团队写作习惯调整细节，但应保留用户明确调用才触发、只交付Markdown文件以及生成前询问是否使用可选去AI味skill等核心行为。
+在支持skill的agent客户端中，明确要求使用本skill生成或修改文档，并提供主题或源材料。生成前，每次都会询问用户是否需要使用`lieflat-less-ai-tone`减少AI味。若用户需要且当前客户端已安装并能调用该skill，就按其流程处理。若当前环境不可用，则询问用户是否安装。
